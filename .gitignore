@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+settings.json
+actions.jsonl
+.vs/
+bin/
+obj/
